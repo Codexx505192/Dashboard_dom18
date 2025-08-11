@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo"><span>Dash</span><span>board</span></div>
+    <button class="add-task">Добавить задачу</button>
+    <div class="view-switch">
+        <a href="#" class="active">Таблица</a>
+        <a href="#">Плитка</a>
+    </div>
+</header> 
+<main>
+    <table>
+
+        <thead>
+            <tr>
+                <th>Заголовок задачи</th>
+                <th>Описание задачи</th>
+                <th>Дата</th>
+                <th>Время</th>
+                <th>Выполнено</th>
+            </tr>
+        </thead>
+        <tbody class="container_Api">
+            <tr>
+                <td>Переписать проект на Vue 3</td>
+                <td>Quia et suscipit iusto recusandae consequatur expedita...</td>
+                <td>21.10.21</td>
+                <td>14:31</td>
+                <td class="status red">Не выполнено</td>
+            </tr>
+            <!-- <tr>
+                <td>Переписать проект на Vue 3</td>
+                <td>Quia et suscipit iusto recusandae consequatur expedita...</td>
+                <td>21.10.21</td>
+                <td>14:31</td>
+                <td class="status.gray">Готово</td>
+            </tr> -->
+            <tr>
+                <td>Переписать проект на Vue 3</td>
+                <td>Quia et suscipit iusto recusandae consequatur expedita...</td>
+                <td>21.10.21</td>
+                <td>14:31</td>
+                <td class="status.blue">В процессе</td>
+            </tr>
+        </tbody>
+    </table>
+</main>   
+
+
+<section class="DashboardContainer">
+
+    <div class="container">
+ 
+        <div class="flx">
+            <h1 class="txt">
+                Dashboard
+            </h1>
+
+            <button class="btn">
+                Добавить задачу
+            </button>
+        </div>
+
+        <ul class="ul1">
+            <li class="li1">Показать задачи как:</li>
+            <li class="li2">Таблица</li>
+            <li class="li3">Плитка</li>
+        </ul>
+
+        <div class="DashboardGrid">
+
+            <div class="itm">
+                <h2 class="txt1">
+                    Переписать проект на Vue 3
+                </h2>
+
+                <p class="txt2">
+                    Quia et suscipit\nsuscipit recusandae <br> consequuntur  expedita et cum\nreprehenderit <br> molestiae ut ut quas totam\nnostrum rerum <br>
+                     est autem sunt rem eveniet architecto
+                </p>
+
+
+                <div class="time">
+                    <p class="txt3">
+                        21.10.21
+                    </p>
+
+                    <p class="txt4">
+                        14:31
+                    </p>
+                </div>
+
+                <p class="txt5">
+                    В прогрессе
+                </p>
+            </div>
+
+           
+        </div>
+
+    </div>
+</section>
+
+    <script src="./script.js"></script>
+</body>
+</html>
